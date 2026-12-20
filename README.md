@@ -1,55 +1,99 @@
 # Security Log Analyzer
 
-A Python-based web application that analyses security log files to identify suspicious login activities and repeated failed login attempts.
+A Python-based cybersecurity project developed to analyse security log files and identify potentially suspicious activities. The application provides a web-based interface that allows users to upload log files and review the analysis results.
 
-🔗 **Live Demo:** [Try Security Log Analyzer](https://security-log-analyzer-dmkv9wgw4kfbdoaqepeejf.streamlit.app/)
+🌐 **Live Demo:** [Security Log Analyzer](https://security-log-analyzer-dmkv9wgw4kfbdoaqepeejf.streamlit.app/)
+
+💻 **GitHub Repository:** [Security Log Analyzer](https://github.com/athirahahmad/security-log-analyzer)
+
+---
+
+## About the Project
+
+Security logs contain important information about activities and events occurring within a computer system or network. Analysing these logs can help identify unusual behaviour, potential security threats and suspicious activities.
+
+The Security Log Analyzer was developed to demonstrate how log analysis can support basic security monitoring. It provides a platform for reviewing log information and identifying events that may require further investigation.
 
 ## Features
 
-- Upload security log files in TXT format.
-- Analyse successful and failed login attempts.
-- Count total login activities.
-- Detect repeated failed login attempts from the same IP address.
-- Identify potentially suspicious IP addresses.
-- Generate security alerts based on a configurable threshold.
-- Display login activity charts.
-- View detailed security log records.
-- Download analysis results as CSV.
+- **Log File Upload** – Allows users to upload security log files for analysis.
+- **Log Analysis** – Processes uploaded log information.
+- **Suspicious Activity Detection** – Helps identify potentially suspicious events within the logs.
+- **Analysis Results** – Displays the results of the log analysis.
+- **Web-Based Interface** – Provides an interactive interface using Streamlit.
 
 ## Technologies Used
 
-- Python 3
-- Streamlit
-- Pandas
-- Matplotlib
-- Regular Expressions
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Streamlit | Web application interface |
 
-## Getting Started
+## How to Use
 
-1. Clone this repository.
-2. Open the project folder.
-3. Install the required dependencies:
+1. Open the [Security Log Analyzer](https://security-log-analyzer-dmkv9wgw4kfbdoaqepeejf.streamlit.app/).
+2. Upload a supported security log file.
+3. Start the log analysis process.
+4. Review the analysis results displayed by the application.
+5. Examine any potentially suspicious activities identified by the tool.
 
-```bash
+## Installation and Setup
+
+To run the project locally, follow these steps.
+
+### 1. Clone the Repository
+
+```bash id="k2w8q3"
+git clone https://github.com/athirahahmad/security-log-analyzer.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash id="h7n4x9"
+cd security-log-analyzer
+```
+
+### 3. Install Dependencies
+
+```bash id="p3m6v2"
 pip install -r requirements.txt
 ```
 
-4. Run the application:
+### 4. Run the Application
 
-```bash
+```bash id="r8c5z1"
 streamlit run app.py
 ```
 
+The application will open in your default web browser.
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Understanding the importance of security logs in cybersecurity.
+- Analysing log information to identify potentially suspicious activities.
+- Developing applications using Python.
+- Creating interactive web interfaces with Streamlit.
+- Understanding the role of security monitoring in identifying potential threats.
+- Improving problem-solving and technical skills.
+
 ## Project Purpose
 
-This project demonstrates basic cybersecurity monitoring and log analysis techniques.
+This project demonstrates how security log analysis can support cybersecurity monitoring by helping identify potentially suspicious activities recorded in system logs.
 
-It helps identify potentially suspicious login activities by analysing failed login attempts and detecting IP addresses that exceed a specified threshold.
+**Disclaimer:** This project is intended for educational purposes. The analysis results should be treated as indicators for further investigation rather than confirmation of a security incident.
 
-The project introduces fundamental concepts related to security monitoring and intrusion detection.
-
-**Disclaimer:** This is an educational tool that analyses logs in a specific format. Repeated failed login attempts do not necessarily confirm malicious activity.
+---
 
 ## Author
 
-Developed as part of a personal cybersecurity learning portfolio.
+**Maiathirah Adini Binti Ahmad Rashdan**
+
+- GitHub: [athirahahmad](https://github.com/athirahahmad)
+- LinkedIn: [Maiathirah Adini](https://www.linkedin.com/in/maiathirahadini)
+- Email: maiathirah501@gmail.com
+
+---
+
+*Developed as part of my personal learning and cybersecurity project portfolio.*
